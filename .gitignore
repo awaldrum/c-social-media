@@ -1,0 +1,20 @@
+# Debug and test files
+Debug.h
+test_cases*.csv
+output.txt
+main.c.bak
+
+# Build outputs
+*.exe
+*.o
+*.obj
+
+# CMake build directory
+cmake-build-debug/
+
+# IDE files
+.idea/
+.vscode/
+
+# Backup files
+*.bak
